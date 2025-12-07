@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Me ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: #ffe6e9;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* First screen */
+        #screen1 {
+            text-align: center;
+        }
+
+        #screen1 h1 {
+            font-size: 6vw;
+            color: #c60045;
+            margin-bottom: 25px;
+        }
+
+        button {
+            background-color: #ff4d6d;
+            color: white;
+            padding: 15px 40px;
+            font-size: 5vw;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        /* Message screen */
+        #screen2 {
+            display: none;
+            font-size: 9vw;
+            font-weight: bold;
+            color: #c60045;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- FIRST VIEW -->
+    <div id="screen1">
+        <h1>Click the button below ❤️</h1>
+        <button onclick="showText()">Click here</button>
+    </div>
+
+    <!-- SECOND VIEW -->
+    <div id="screen2">
+        I MISS YOU SO MUCH BBMJUNE❤️
+    </div>
+
+    <script>
+        function showText() {
+            document.getElementById("screen1").style.display = "none";
+            document.getElementById("screen2").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
